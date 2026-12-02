@@ -1,0 +1,7 @@
+raw/
+*.pdf
+__pycache__/
+wiki/elte-private/
+wiki/clinical-*/
+wiki/joint/
+wiki/log.md
