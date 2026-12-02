@@ -39,3 +39,7 @@ Requirements: Python 3; `pdftotext`/`pdfinfo` (poppler) for `ex.sh`.
 
 Draft. Many pages carry `[check]` items: facts that could not be verified from the source.
 Treat them as open, not as findings.
+
+## License
+Scripts (tools/): MIT License, see LICENSE.
+Wiki content (wiki/, SCHEMA.md): Creative Commons Attribution 4.0 (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
